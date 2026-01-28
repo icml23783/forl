@@ -1,0 +1,83 @@
+# Byte-compiled / temporary / backup files
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.bak
+*.swp
+*.npz
+*.pth
+*.lprof
+*.prof
+*.pkl
+
+# Caches and logs
+__pycache__/
+.pytest_cache
+.pytype/
+.cache
+logs/
+ghostdriver.log
+MUJOCO_LOG.TXT
+htmlcov
+.ipynb_checkpoints
+junk
+
+# IDE/editor files
+.DS_Store
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+
+# Coverage reports
+.coverage
+.coverage.*
+
+# Build and distribution folders
+_build/
+build/
+dist/
+.eggs/
+*.egg-info
+
+# Virtual environments
+env/
+venv/
+.env/
+.venv/
+
+# Project-specific data and results
+keys/
+supervised_datasets/
+generated_environment
+old_results
+training_results.json
+training_progess.csv
+
+# Model/data output folders
+/trained
+/runs
+/wandb
+/record
+/sumo_ingolstadt
+/offline_training_runs
+/offline_runs
+/benchmarks
+/comparison_outputs
+
+# Training outputs (per component)
+**/training/
+**/groupname_results/
+**/recordings/
+**/worldmodel_training/
+**/predictor_training/
+**/comparison_outputs/
+
+# Weights & Biases
+wandb/
+**/wandb/
+
+# Miscellaneous
+git_rewrite_commit_history.sh
+src

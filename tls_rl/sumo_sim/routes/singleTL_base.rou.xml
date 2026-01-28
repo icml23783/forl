@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+  <vType id="standard_car" accel="2.6" decel="4.5" length="5" minGap="2.5" maxSpeed="70" sigma="0.5" />
+  <route id="SN" edges="-E4 E3" />
+  <route id="SE" edges="-E4 E1" />
+  <route id="SW" edges="-E4 E2" />
+  <route id="EN" edges="-E1 E3" />
+  <route id="ES" edges="-E1 E4" />
+  <route id="EW" edges="-E1 E2" />
+  <route id="NE" edges="-E3 E1" />
+  <route id="NS" edges="-E3 E4" />
+  <route id="NW" edges="-E3 E2" />
+  <route id="WN" edges="-E2 E3" />
+  <route id="WS" edges="-E2 E4" />
+  <route id="WE" edges="-E2 E1" />
+
+</routes>

@@ -1,0 +1,16 @@
+ingolstadt_24h_3040:
+  cfg_file: "config_ingolstadt_cut.sumocfg"
+  simulation_min_starttime: 0
+  simulation_max_starttime: 86400
+  intersection: cluster_25579770_2633530003_2633530004_2633530005
+
+random_intersection:
+  cfg_file: "single.sumocfg"
+  simulation_min_starttime: 500
+  simulation_max_starttime: 5000
+  intersection: J8
+
+singleTL:
+  net_file: "singleTL.net.xml"
+  route_file: "singleTL_base.rou.xml"
+  random_traffic: True

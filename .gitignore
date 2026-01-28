@@ -1,0 +1,11 @@
+*.code-workspace
+wandb/
+**/wandb/
+generated_environment/
+.vscode/
+__pycache__/
+.claude/
+.idea/
+**/.idea/
+*.log
+*.zip

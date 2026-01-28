@@ -1,0 +1,139 @@
+# Action Chunking Configuration File
+# Aligned with action_chunking/train.py
+# Environment configs adapted from forl/config.yaml
+
+# General settings
+seed: 42
+
+# Gymnasium Environments
+LunarLander-v3:
+  algorithm: PPO
+  total_timesteps: 1_000_000
+  num_envs: 8
+  prolong_length: 1
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.98
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+LunarLanderContinuous-v3:
+  algorithm: PPO
+  total_timesteps: 2_000_000
+  num_envs: 4
+  prolong_length: 10
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.0003
+  n_steps: 1024
+  batch_size: 64
+  n_epochs: 4
+  gamma: 0.99
+  gae_lambda: 0.98
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  normalize_advantage: true
+
+highway-fast-v0:
+  algorithm: PPO
+  total_timesteps: 7_500_000
+  num_envs: 16
+  prolong_length: 5
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 128
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+Pendulum-v1:
+  algorithm: PPO
+  total_timesteps: 1_000_000
+  num_envs: 4
+  prolong_length: 5
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.001
+  n_steps: 1024
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+Hopper-v5:
+  algorithm: PPO
+  total_timesteps: 10_000_000
+  num_envs: 8
+  prolong_length: 10
+  seed: 42
+  # PPO hyperparameters for continuous control
+  learning_rate: 0.0003
+  n_steps: 1024
+  batch_size: 128
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  use_sde: true
+  sde_sample_freq: 4
+  normalize_advantage: true
+
+CartPole-v1:
+  algorithm: PPO
+  total_timesteps: 1_000_000
+  num_envs: 8
+  prolong_length: 5
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+tls:
+  algorithm: PPO
+  total_timesteps: 2_500_000
+  num_envs: 8
+  prolong_length: 10
+  seed: 42
+  # PPO hyperparameters
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  normalize_observation: false
+

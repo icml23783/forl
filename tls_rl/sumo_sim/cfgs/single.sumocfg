@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<configuration>
+   <input>
+      <net-file value="single.net.xml"/>
+      <route-files value="test.rou.xml"/>
+   </input>
+   <time begin="0" end="10000"/>
+   <processing>
+      <step-length value="1"/>
+      <max-depart-delay value="100"/>
+      <device.rerouting.probability value="0"/>
+   </processing>
+</configuration>

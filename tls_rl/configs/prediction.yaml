@@ -1,0 +1,6 @@
+horizon: 4
+reward: -1
+reward_decay: 0.95
+warmup_steps: 0 
+linear_warmup_steps: 0 
+add_predictions_to_state: False
