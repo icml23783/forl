@@ -1,7 +1,7 @@
 # Forecasting-Conditioned Reinforcement Learning (FoRL)
 
-This repository contains the code for **FoRL: Embedding Multi-Step Self-Forecasting as an Inductive Bias in
-Reinforcement Learning** (under review at ICML 2026).
+This repository contains the code for **Forecasting-Conditioned Reinforcement Learning: Anticipatable Policies via
+Multi-Step Self-Forecasting**.
 
 FoRL extends model-free RL agents by augmenting the policy with multi-step self-forecasts. The policy jointly predicts its next action and a sequence of future actions, and conditions its own learning on these forecasts via two mechanisms:
 
